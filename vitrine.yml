@@ -8,32 +8,40 @@ hero:
   tagline: Plataformas web escalables con Laravel, React y PostgreSQL.
   widgets:
     - { icon: location, label: Ubicación, value: 'Nueva Esparta, VE' }
-    - { icon: building, label: Actual, value: Alcaldía de Mariño }
+    - { icon: book, label: Formación, value: Ing. de Sistemas }
     - { icon: code, label: Stack, value: 'Laravel · React · TS' }
 
 expertise:
-  title: Especialidad
+  title: Especialidad y proyectos
   tiles:
-    - eyebrow: Full Stack · Laravel & React
-      headline: ['De la arquitectura', 'a producción.']
-      body: 'Plataformas públicas, clínicas y comerciales de punta a punta, con pruebas automatizadas, CI/CD y diseño centrado en el usuario.'
+    - eyebrow: Desarrollo Full Stack
+      headline: ['Sistemas web reales,', 'pensados para escalar.']
+      body: 'Construyo aplicaciones completas de punta a punta: modelado de datos, APIs REST en Laravel e interfaces modernas en React con TypeScript.'
       icons: [laravel, react, typescript, postgresql, tailwindcss, docker]
-    - eyebrow: Sector público
+    - eyebrow: Impacto en producción
       headline: ['+1.000', 'usuarios.']
-      body: 'ERP Autogobierno (+20 direcciones), +9.900 casos gestionados y nómina de +2.800 trabajadores.'
-      icons: [php, inertia, ubuntu]
-    - eyebrow: Liderazgo técnico
-      headline: ['Liderazgo', 'y CI/CD.']
-      body: 'Dirección de equipos, revisión de PRs, control de accesos RBAC + 2FA y auditoría.'
-      icons: [githubactions, git, docker]
-    - eyebrow: Clínica y web
-      headline: ['Salud y', 'coworking.']
-      body: 'FisioVitalMGTA (CIE-10 y cobros con tasa BCV) y portal bilingüe HUB Networking MGTA.'
+      body: 'Plataformas multi-módulo en uso diario: más de 9.900 solicitudes procesadas y nóminas de +2.800 personas.'
+      icons: [php, laravel, postgresql]
+    - eyebrow: Sistema clínico
+      headline: ['Salud y', 'citas web.']
+      body: 'FisioVitalMGTA: historial clínico CIE-10, agenda, cobros en Bs/USD con tasa BCV y presupuestos en PDF.'
+      icons: [react, inertia, mysql]
+    - eyebrow: Portal comercial
+      headline: ['Webs y', 'reservas.']
+      body: 'HUB Networking MGTA: portal bilingüe de coworking, alquiler de espacios, SEO y reportes en Excel.'
       icons: [vite, shadcnui, radixui]
-    - eyebrow: Mapas y social
-      headline: ['Mapas y', 'social.']
-      body: 'Reportes comunitarios con Leaflet e interfaz para Venezuela Encuentra.'
+    - eyebrow: Mapas e impacto social
+      headline: ['Mapas y', 'reportes.']
+      body: 'Incidencias geolocalizadas con Leaflet e interfaz de alta presión para Venezuela Encuentra.'
       icons: [leaflet, nodedotjs, figma]
+    - eyebrow: Seguridad y control
+      headline: ['Roles,', '2FA y logs']
+      body: 'Permisos granulares (RBAC), autenticación en dos pasos y auditoría completa de cada acción.'
+      icons: [php, typescript, git]
+    - eyebrow: Liderazgo y despliegue
+      headline: ['Equipos', 'y CI/CD.']
+      body: 'Liderazgo técnico, revisión de PRs, pruebas automatizadas y despliegue con Docker y Dokploy.'
+      icons: [docker, githubactions, ubuntu]
 
 # Descomenta y coloca un repositorio PÚBLICO tuyo si quieres mostrar la tarjeta Featured:
 # featured: luuissroodri/tu-repositorio-publico
