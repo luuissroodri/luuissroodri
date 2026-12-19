@@ -16,23 +16,23 @@ expertise:
   tiles:
     - eyebrow: Full Stack · Laravel & React
       headline: ['De la arquitectura', 'a producción.']
-      body: 'Sistemas de administración pública, plataformas clínicas y portales bilingües de punta a punta con pruebas automatizadas, análisis estático y CI/CD.'
+      body: 'Plataformas públicas, clínicas y comerciales de punta a punta, con pruebas automatizadas, CI/CD y diseño centrado en el usuario.'
       icons: [laravel, react, typescript, postgresql, tailwindcss, docker]
-    - eyebrow: Impacto real
-      headline: '+1.000 usuarios y +9.900 casos.'
-      body: 'Autogobierno (ERP municipal) para +20 direcciones y nómina de +2.800 trabajadores.'
+    - eyebrow: Sector público
+      headline: ['+1.000', 'usuarios.']
+      body: 'ERP Autogobierno (+20 direcciones), +9.900 casos gestionados y nómina de +2.800 trabajadores.'
       icons: [php, inertia, ubuntu]
     - eyebrow: Liderazgo técnico
-      headline: 'Equipos, CI/CD y seguridad.'
-      body: 'Liderazgo de desarrolladores, revisión de PRs, RBAC + 2FA y auditoría.'
-      icons: [githubactions, git, eslint]
-    - eyebrow: Clínico y comercial
-      headline: 'FisioVitalMGTA y HUB MGTA.'
-      body: 'Historial clínico CIE-10, cobros con tasa BCV, SEO y portal coworking bilingüe.'
+      headline: ['Liderazgo', 'y CI/CD.']
+      body: 'Dirección de equipos, revisión de PRs, control de accesos RBAC + 2FA y auditoría.'
+      icons: [githubactions, git, docker]
+    - eyebrow: Clínica y web
+      headline: ['Salud y', 'coworking.']
+      body: 'FisioVitalMGTA (CIE-10 y cobros con tasa BCV) y portal bilingüe HUB Networking MGTA.'
       icons: [vite, shadcnui, radixui]
-    - eyebrow: Mapas e impacto social
-      headline: 'Incidencias y voluntariado.'
-      body: 'Reportes comunitarios con mapas y UI de alta presión en Venezuela Encuentra.'
+    - eyebrow: Mapas y social
+      headline: ['Mapas y', 'social.']
+      body: 'Reportes comunitarios con Leaflet e interfaz para Venezuela Encuentra.'
       icons: [leaflet, nodedotjs, figma]
 
 # Descomenta y coloca un repositorio PÚBLICO tuyo si quieres mostrar la tarjeta Featured:
@@ -48,16 +48,15 @@ specs:
     - label: Backend
       items: [php, laravel, inertia, nodedotjs]
     - label: Bases de datos
-      items: [postgresql, mysql]
-    - label: DevOps y CI
-      items: [docker, githubactions, ubuntu, vercel]
-    - label: Herramientas
-      items: [git, github, figma, eslint]
+      items: [postgresql, mysql, { icon: sqlite, label: SQL }]
+    - label: Despliegue y CI
+      items: [docker, { icon: docker, label: Dokploy }, coolify, { icon: githubactions, label: 'GH Actions' }]
+    - label: Entorno y diseño
+      items: [ubuntu, git, github, figma]
 
 activity: true
 
 links:
   - { icon: linkedin, label: LinkedIn, url: 'https://www.linkedin.com/in/luis-enrique-rodr%C3%ADguez-cheng-72918a372/' }
   - { icon: globe, label: Portafolio, url: 'https://porftolio-web.vercel.app/' }
-  - { icon: instagram, label: Instagram, url: 'https://www.instagram.com/luuissroodri' }
   - { icon: mail, label: Email, url: 'mailto:luuissroodri@gmail.com' }
