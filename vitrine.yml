@@ -1,0 +1,63 @@
+wallpaper: nebula
+accent: purple
+language: es
+
+hero:
+  name: Luis Enrique Rodríguez Cheng
+  role: Ingeniero de Sistemas · Full Stack Developer
+  tagline: Plataformas web escalables con Laravel, React y PostgreSQL.
+  widgets:
+    - { icon: location, label: Ubicación, value: 'Nueva Esparta, VE' }
+    - { icon: building, label: Actual, value: Alcaldía de Mariño }
+    - { icon: code, label: Stack, value: 'Laravel · React · TS' }
+
+expertise:
+  title: Especialidad
+  tiles:
+    - eyebrow: Full Stack · Laravel & React
+      headline: ['De la arquitectura', 'a producción.']
+      body: 'Sistemas de administración pública, plataformas clínicas y portales bilingües de punta a punta con pruebas automatizadas, análisis estático y CI/CD.'
+      icons: [laravel, react, typescript, postgresql, tailwindcss, docker]
+    - eyebrow: Impacto real
+      headline: '+1.000 usuarios y +9.900 casos.'
+      body: 'Autogobierno (ERP municipal) para +20 direcciones y nómina de +2.800 trabajadores.'
+      icons: [php, inertia, ubuntu]
+    - eyebrow: Liderazgo técnico
+      headline: 'Equipos, CI/CD y seguridad.'
+      body: 'Liderazgo de desarrolladores, revisión de PRs, RBAC + 2FA y auditoría.'
+      icons: [githubactions, git, eslint]
+    - eyebrow: Clínico y comercial
+      headline: 'FisioVitalMGTA y HUB MGTA.'
+      body: 'Historial clínico CIE-10, cobros con tasa BCV, SEO y portal coworking bilingüe.'
+      icons: [vite, shadcnui, radixui]
+    - eyebrow: Mapas e impacto social
+      headline: 'Incidencias y voluntariado.'
+      body: 'Reportes comunitarios con mapas y UI de alta presión en Venezuela Encuentra.'
+      icons: [leaflet, nodedotjs, figma]
+
+# Descomenta y coloca un repositorio PÚBLICO tuyo si quieres mostrar la tarjeta Featured:
+# featured: luuissroodri/tu-repositorio-publico
+
+specs:
+  title: Stack tecnológico
+  rows:
+    - label: Frontend
+      items: [react, typescript, tailwindcss, vite]
+    - label: UI y Mapas
+      items: [html5, css, { icon: shadcnui, label: shadcn/ui }, leaflet]
+    - label: Backend
+      items: [php, laravel, inertia, nodedotjs]
+    - label: Bases de datos
+      items: [postgresql, mysql]
+    - label: DevOps y CI
+      items: [docker, githubactions, ubuntu, vercel]
+    - label: Herramientas
+      items: [git, github, figma, eslint]
+
+activity: true
+
+links:
+  - { icon: linkedin, label: LinkedIn, url: 'https://www.linkedin.com/in/luis-enrique-rodr%C3%ADguez-cheng-72918a372/' }
+  - { icon: globe, label: Portafolio, url: 'https://porftolio-web.vercel.app/' }
+  - { icon: instagram, label: Instagram, url: 'https://www.instagram.com/luuissroodri' }
+  - { icon: mail, label: Email, url: 'mailto:luuissroodri@gmail.com' }
