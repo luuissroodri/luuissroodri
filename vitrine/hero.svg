@@ -105,10 +105,10 @@
 </g>
 <rect x="296.6" y="266.6" width="246.8" height="86.8" rx="25.4" stroke="url(#glass-rim)" stroke-width="1.2"/>
 <circle cx="338" cy="310" r="20" fill="#FFFFFF" fill-opacity=".16" stroke="#FFFFFF" stroke-opacity=".28"/>
-<g transform="translate(326 298) scale(1)"><g stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="3.5" width="14" height="17" rx="2.2"/><path d="M9 7.6h1.6M13.4 7.6H15M9 11.2h1.6M13.4 11.2H15M9 14.8h1.6M13.4 14.8H15M10.6 20.5v-2.8h2.8v2.8"/></g></g>
+<g transform="translate(326 298) scale(1)"><g stroke="#FFFFFF" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 6.6C10.2 5.2 7.4 4.6 4 4.8v13.1c3.4-.2 6.2.4 8 1.8 1.8-1.4 4.6-2 8-1.8V4.8c-3.4-.2-6.2.4-8 1.8zM12 6.6v13.1"/></g></g>
 <g filter="url(#lift)">
-<text class="text-400" x="372" y="304" font-size="13" fill="#FFFFFF" fill-opacity="0.72">Actual</text>
-<text class="text-600" x="372" y="327" font-size="17" letter-spacing="-0.18" fill="#FFFFFF">Alcaldía de Mariño</text>
+<text class="text-400" x="372" y="304" font-size="13" fill="#FFFFFF" fill-opacity="0.72">Formación</text>
+<text class="text-600" x="372" y="327" font-size="19" letter-spacing="-0.2" fill="#FFFFFF">Ing. de Sistemas</text>
 </g>
 <rect x="560" y="266" width="248" height="88" rx="26" fill="#080314" opacity="0.35" filter="url(#glass-shadow)" transform="translate(0 8)"/>
 <clipPath id="widget-2"><rect x="560" y="266" width="248" height="88" rx="26"/></clipPath>
