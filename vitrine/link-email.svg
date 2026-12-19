@@ -64,7 +64,7 @@
 <rect x="0" y="0" width="144" height="52" rx="26" fill="#080314" opacity="0.18" filter="url(#glass-shadow)" transform="translate(0 8)"/>
 <clipPath id="button"><rect x="0" y="0" width="144" height="52" rx="26"/></clipPath>
 <g clip-path="url(#button)">
-  <g transform="translate(72 26) scale(1.08) translate(-72 -26)"><use href="#wall" xlink:href="#wall" filter="url(#glass-frost)" transform="matrix(0.48 0 0 0.47 -182.4 -99.27)"/></g>
+  <g transform="translate(72 26) scale(1.08) translate(-72 -26)"><use href="#wall" xlink:href="#wall" filter="url(#glass-frost)" transform="matrix(0.48 0 0 0.47 -19.2 -118.18)"/></g>
   <rect x="0" y="0" width="144" height="52" rx="26" fill="#FFFFFF" opacity=".1"/>
   <rect x="0" y="0" width="144" height="52" rx="26" fill="url(#glass-sheen)"/>
   <rect x="0" y="0" width="144" height="52" rx="26" stroke="#FFFFFF" stroke-opacity=".3" stroke-width="7" filter="url(#glass-band)"/>
