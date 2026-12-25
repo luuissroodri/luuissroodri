@@ -9,11 +9,11 @@
 <text class="display-700" x="2" y="38" font-size="32" letter-spacing="-0.8" fill="#F5F5F7">Actividad</text>
 <text class="text-500" x="838" y="38" font-size="14" text-anchor="end" fill="#7D7D82">Últimos 12 meses</text>
 <rect x="0" y="64" width="840" height="280" rx="28" fill="#161B22"/>
-<text class="display-700" x="36" y="136" font-size="40" letter-spacing="-1.2" fill="#F5F5F7">2006</text>
+<text class="display-700" x="36" y="136" font-size="40" letter-spacing="-1.2" fill="#F5F5F7">2009</text>
 <text class="text-500" x="36" y="164" font-size="14" fill="#A1A1A6">Contribuciones</text>
-<text class="display-700" x="228" y="136" font-size="40" letter-spacing="-1.2" fill="#F5F5F7">215</text>
+<text class="display-700" x="228" y="136" font-size="40" letter-spacing="-1.2" fill="#F5F5F7">216</text>
 <text class="text-500" x="228" y="164" font-size="14" fill="#A1A1A6">Días activos</text>
-<text class="display-700" x="420" y="136" font-size="40" letter-spacing="-1.2" fill="#F5F5F7">1<tspan dx="5" class="text-500" font-size="17" letter-spacing="0" fill="#A1A1A6">día</tspan></text>
+<text class="display-700" x="420" y="136" font-size="40" letter-spacing="-1.2" fill="#F5F5F7">2<tspan dx="5" class="text-500" font-size="17" letter-spacing="0" fill="#A1A1A6">días</tspan></text>
 <text class="text-500" x="420" y="164" font-size="14" fill="#A1A1A6">Racha actual</text>
 <text class="display-700" x="612" y="136" font-size="40" letter-spacing="-1.2" fill="#F5F5F7">13<tspan dx="5" class="text-500" font-size="17" letter-spacing="0" fill="#A1A1A6">días</tspan></text>
 <text class="text-500" x="612" y="164" font-size="14" fill="#A1A1A6">Racha más larga</text>
@@ -70,10 +70,10 @@
 <rect x="749.28" y="268.91" width="8" height="27.09" rx="4" fill="#BF5AF2"/>
 <rect x="763.77" y="266.99" width="8" height="29.01" rx="4" fill="#BF5AF2"/>
 <rect x="778.26" y="268.53" width="8" height="27.47" rx="4" fill="#BF5AF2"/>
-<rect x="792.75" y="275.43" width="8" height="20.57" rx="4" fill="#BF5AF2"/>
-<path d="M36 275.49H804" stroke="#7D7D82" stroke-dasharray="3 4" opacity=".7"/>
-<rect x="36" y="254.49" width="93.85" height="18" rx="9" fill="#161B22"/>
-<text class="text-500" x="42" y="267.49" font-size="12" fill="#7D7D82">media 38/sem</text>
+<rect x="792.75" y="274.28" width="8" height="21.72" rx="4" fill="#BF5AF2"/>
+<path d="M36 275.47H804" stroke="#7D7D82" stroke-dasharray="3 4" opacity=".7"/>
+<rect x="36" y="254.47000000000003" width="93.85" height="18" rx="9" fill="#161B22"/>
+<text class="text-500" x="42" y="267.47" font-size="12" fill="#7D7D82">media 38/sem</text>
 <text class="text-500" x="68.23" y="320" font-size="12" fill="#7D7D82">Ene</text>
 <text class="text-500" x="126.19" y="320" font-size="12" fill="#7D7D82">Feb</text>
 <text class="text-500" x="184.15" y="320" font-size="12" fill="#7D7D82">Mar</text>
