@@ -13,7 +13,7 @@
 <text class="text-500" x="36" y="164" font-size="14" fill="#A1A1A6">Contribuciones</text>
 <text class="display-700" x="228" y="136" font-size="40" letter-spacing="-1.2" fill="#F5F5F7">216</text>
 <text class="text-500" x="228" y="164" font-size="14" fill="#A1A1A6">Días activos</text>
-<text class="display-700" x="420" y="136" font-size="40" letter-spacing="-1.2" fill="#F5F5F7">2<tspan dx="5" class="text-500" font-size="17" letter-spacing="0" fill="#A1A1A6">días</tspan></text>
+<text class="display-700" x="420" y="136" font-size="40" letter-spacing="-1.2" fill="#F5F5F7">0<tspan dx="5" class="text-500" font-size="17" letter-spacing="0" fill="#A1A1A6">días</tspan></text>
 <text class="text-500" x="420" y="164" font-size="14" fill="#A1A1A6">Racha actual</text>
 <text class="display-700" x="612" y="136" font-size="40" letter-spacing="-1.2" fill="#F5F5F7">13<tspan dx="5" class="text-500" font-size="17" letter-spacing="0" fill="#A1A1A6">días</tspan></text>
 <text class="text-500" x="612" y="164" font-size="14" fill="#A1A1A6">Racha más larga</text>
